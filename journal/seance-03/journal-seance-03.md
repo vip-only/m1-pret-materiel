@@ -5,10 +5,10 @@
 | **Numéro ETU** | 3215  |
 | **Nom et prénom** | RAZAFINDRABE Mirantsoa Safidy |
 | **Date** | 27-12-2026 |
-| **Durée réelle** |  |
+| **Durée réelle** |3h30  |
 | **Dépôt public** | https://github.com/vip-only/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-03/journal-seance-03.md` |
-| **Dernier commit** |  |
+| **Dernier commit** | 28-12-2026 00:30 |
 | **Système et version de PHP** | Windows | PHP 8.6.1 |
 
 ---
@@ -141,7 +141,7 @@ Message d'erreur copié exactement, avec le fichier et la ligne indiqués.
 - **Défi choisi** (A, B, C ou D) :  B
 - **Démarche suivie** :  il faut start la session dans index.php ensuite créer une fonction setter et getter de la session flash suivi de setter la session en cas de succes du pret et une lecture du flash dans detail des equipements
 - **Résultat** (captures dans `journal/seance-03/captures/`) : journal/seance-03/captures/image.png 
-- **Limites constatées** :
+- **Limites constatées** : 
 
 ---
 
@@ -169,7 +169,7 @@ les SQL dans les actions non dans des répertoires dédiés, les roles de routes
 - **Une notion encore floue** :  les fonctions sur les url et chemiin courants
 - **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) : `$_SERVER['REQUEST_URI']`  
 - **Part du travail assistée par l'IA** (estimation en %) :  10%
-- **Trois limites de mon code actuel (pour la séance 4\)** : 1\.Requêtes SQL ou logique métier dans actions 2\. 3\.  
+- **Trois limites de mon code actuel (pour la séance 4\)** : 1\.Requêtes SQL ou logique métier dans actions(manque de répartition) 2\.Création de classes difficiles 3\.  Manque de gestion de role et identification
 - **Question à poser en début de séance 4** :
 
 ### Niveau perçu après la séance
