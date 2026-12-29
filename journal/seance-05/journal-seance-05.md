@@ -101,23 +101,45 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 1
 
-- **Partie / niveau** :  
-- **Essai seul avant le prompt (durée, résultat)** :  
-- **Prompt envoyé** :  
-- **Réponse retenue (résumé)** :  
+- **Partie / niveau** :  PARTIE 2 
+- **Essai seul avant le prompt (durée, résultat)** :  20min
+- **Prompt envoyé** :  comment fonctionne la fonction vue utilisé dans controller dans flighpt php?
+- **Réponse retenue (résumé)** :  la « vue » sert à séparer la logique (contrôleur) de l'affichage (HTML). Le contrôleur prépare les données, puis la vue les affiche. + exemple d'utilissation
 - **Réponse rejetée ou modifiée, avec la raison** :  
-- **Vérification effectuée (documentation, test, relecture du code)** :  
-- **Apprentissage (une phrase, avec vos mots)** :
+- **Vérification effectuée (documentation, test, relecture du code)** : test  
+- **Apprentissage (une phrase, avec vos mots)** : utilisation de vue et enlevé this devant vue 
 
 ### Échange n° 2
 
-- **Partie / niveau** :  
+- **Partie / niveau** :  PARTIE 3
 - **Essai seul avant le prompt (durée, résultat)** :  
-- **Prompt envoyé** :  
-- **Réponse retenue (résumé)** :  
+- **Prompt envoyé** :  qu'est ce que c'est et comment on crée Gérée avec Flight::map('notFound', ...) dans flight php?
+- **Réponse retenue (résumé)** :  personnalisation de l'erreur 404
 - **Réponse rejetée ou modifiée, avec la raison** :  
-- **Vérification effectuée (documentation, test, relecture du code)** :  
-- **Apprentissage (une phrase, avec vos mots)** :
+- **Vérification effectuée (documentation, test, relecture du code)** : test  
+- **Apprentissage (une phrase, avec vos mots)** : où mettre Flight::map('notFound', ...) et pourquoi l'utiliser
+
+### Échange n° 3
+
+- **Partie / niveau** :  partie 6
+- **Essai seul avant le prompt (durée, résultat)** :  8min
+- **Prompt envoyé** :  c'est quoi Flight::group et comment ça fonctionne?
+- **Réponse retenue (résumé)** :  c'est le regroupement des routes qui ont un préfixe commun dans notre cas 'prets/' avec 2 méthodes 
+- **Réponse rejetée ou modifiée, avec la raison** :  
+- **Vérification effectuée (documentation, test, relecture du code)** : test  
+- **Apprentissage (une phrase, avec vos mots)** : Il existe 2 façcons différentes de faire des groupes de routes
+
+
+### Échange n° 4 
+
+- **Partie / niveau** :  partie 6
+- **Essai seul avant le prompt (durée, résultat)** :  
+- **Prompt envoyé** :  comment construit une ligne de journal en UTC comme dans les log?
+- **Réponse retenue (résumé)** :  utiliser gmdate(), qui donne toujours l'heure UTC
+- **Réponse rejetée ou modifiée, avec la raison** :  
+- **Vérification effectuée (documentation, test, relecture du code)** : test 
+- **Apprentissage (une phrase, avec vos mots)** : gmdate() est une fonction qui retourne l'heure UTC peut importe le fuseaux horaires où je me trouve ou les serveurs
+
 
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
