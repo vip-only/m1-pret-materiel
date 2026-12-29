@@ -5,10 +5,10 @@
 | **Numéro ETU** | 3215 |
 | **Nom et prénom** | RAZAFINDRABE Mirantsoa Safidy |
 | **Date** | 28-12-2026 |
-| **Durée réelle** |  |
+| **Durée réelle** | 4h |
 | **Dépôt public** | https://github.com/vip-only/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-04/journal-seance-04.md` |
-| **Dernier commit** |  |
+| **Dernier commit** | 02:05  |
 | **Système et version de PHP** | Windows | PHP 8.6.1  |
 
 ---
